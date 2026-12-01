@@ -13,7 +13,7 @@
 
 I build scalable web and mobile applications with a focus on backend architectures, real-time systems, REST APIs, database performance, and third-party service integrations.
 
-My primary stack centers on **TypeScript, Node.js, Next.js, React, and Go**, taking products from initial system design through containerization, load testing, and deployment.
+My primary stack centers on **TypeScript, Node.js, Next.js, React, Vue.js, and Go**, taking products from initial system design through containerization, load testing, and deployment.
 
 ---
 
@@ -33,6 +33,7 @@ My primary stack centers on **TypeScript, Node.js, Next.js, React, and Go**, tak
 
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=for-the-badge)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white&style=for-the-badge)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white&style=for-the-badge)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB&style=for-the-badge)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white&style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge)
@@ -69,6 +70,24 @@ My primary stack centers on **TypeScript, Node.js, Next.js, React, and Go**, tak
 ---
 
 ## Featured Projects
+
+### Traceline — Real-Time Multi-Tenant Issue Tracker
+
+A Linear-inspired, multi-tenant Kanban and issue tracking platform built for concurrent team collaboration, strict tenant isolation, and real-time board synchronization.
+
+**Key features:**
+
+- Multi-tenant workspace and project isolation enforced with composite PostgreSQL foreign keys and role-based access control
+- Real-time Kanban board syncing powered by a Go WebSocket Hub, Redis Pub/Sub fan-out, and single-use Redis WebSocket tickets
+- Fractional indexing drag-and-drop with automatic column rebalancing, WIP limits, and Optimistic Concurrency Control (`409 Conflict` recovery)
+- Custom authentication with Argon2id hashing and HttpOnly refresh token rotation with reuse detection
+- Sprint cycles, editable comments, immutable workspace/issue audit logs, telemetry metrics, and a global `Cmd+K` command palette
+
+**Technologies:** Go (Echo), Vue 3, TypeScript, Pinia, PostgreSQL, Redis, WebSockets, Tailwind CSS, Docker
+
+[View Repository](https://github.com/Uygarkilic53/TraceLineWeb)
+
+---
 
 ### VeloStream — Polyglot Live Streaming Platform
 
@@ -157,6 +176,7 @@ A full-stack cinema reservation application with separate user and admin panels 
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=uygarkilic53&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=uygarkilic53&show_icons=true&theme=tokyonight" style="display:none"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uygarkilic53&layout=compact&theme=tokyonight" alt="Top Languages" height="180px"/>
 </p>
 
